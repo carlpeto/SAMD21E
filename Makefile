@@ -45,6 +45,7 @@ SWIFT_FLAGS := \
   -parse-as-library \
   -Osize \
   -import-bridging-header Sources/Support/BridgingHeader.h \
+  -Xcc -fno-pic \
   $(foreach f,$(CFLAGS),-Xcc $(f)) \
   $(foreach f,$(INCLUDES),-Xcc $(f))
 
